@@ -25,8 +25,12 @@ java21() {
     set_java jdk-21.jdk
 }
 
-graalvm() {
-    set_java  graalvm-jdk-21+35.1
+graalvm21() {
+    set_java graalvm-jdk-21+35.1
+}
+
+graalvm23() {
+    set_java graalvm-jdk-23+37.1
 }
 
 set_java () {
@@ -38,4 +42,4 @@ set_java () {
 }
 
 # Default
-graalvm
+graalvm23

@@ -33,3 +33,6 @@ set-option -g allow-rename off
 
 # History buffer
 set-option -g history-limit 20000
+
+# Term
+set -g default-terminal "screen-256color"

@@ -43,9 +43,6 @@ done
 
 unset config_files
 
-# added by travis gem
-[ -f /Users/zac/.travis/travis.sh ] && source /Users/zac/.travis/travis.sh
-
 # iterm2 shell integration
 test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
 
@@ -66,3 +63,16 @@ source /Users/zac/.docker/init-zsh.sh || true # Added by Docker Desktop
 
 # GitHub
 export GITHUB_TOKEN="op://Private/Github token/password"
+
+export WASMTIME_HOME="$HOME/.wasmtime"
+
+export PATH="$WASMTIME_HOME/bin:$PATH"
+
+#THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
+export SDKMAN_DIR="$HOME/.sdkman"
+[[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
+# The following lines have been added by Docker Desktop to enable Docker CLI completions.
+fpath=(/Users/zac/.docker/completions $fpath)
+autoload -Uz compinit
+compinit
+# End of Docker CLI completions

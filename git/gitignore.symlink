@@ -92,3 +92,4 @@ project/.bloop/
 ## Eget
 **/zac*
 *.zac
+jprofiler*
